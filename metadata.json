@@ -1,0 +1,6 @@
+{
+  "name": "Movie Mogul",
+  "description": "A 2D entertainment industry and life simulator where you rise from an indie filmmaker to building a global cinema and streaming conglomerate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
